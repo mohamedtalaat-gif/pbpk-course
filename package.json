@@ -1,0 +1,28 @@
+{
+  "name": "pbpk-course",
+  "version": "1.0.0",
+  "description": "A web component that draws the time course of a three-compartment brain model (plasma, brain, lysosome) for a small molecule, with the brain-to-plasma ratio over time and the window in which a single Kp,uu value is read off.",
+  "type": "module",
+  "main": "src/pbpk-course.js",
+  "exports": {
+    ".": "./src/pbpk-course.js",
+    "./core": "./src/core.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node scripts/check-test-count.mjs test --min 50",
+    "test:runner": "node --test"
+  },
+  "license": "MIT",
+  "author": "Muhammad Talaat",
+  "repository": "github:mohamedtalaat-gif/pbpk-course",
+  "keywords": [
+    "web-component",
+    "pbpk",
+    "blood-brain-barrier",
+    "kpuu",
+    "cheminformatics"
+  ]
+}

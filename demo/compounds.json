@@ -1,0 +1,85 @@
+[
+ {
+  "name": "caffeine",
+  "mw": 194.194,
+  "logp": -1.029,
+  "tpsa": 61.82
+ },
+ {
+  "name": "diazepam",
+  "mw": 284.746,
+  "logp": 3.154,
+  "tpsa": 32.67
+ },
+ {
+  "name": "morphine",
+  "mw": 285.343,
+  "logp": 1.198,
+  "tpsa": 52.93
+ },
+ {
+  "name": "haloperidol",
+  "mw": 375.871,
+  "logp": 4.426,
+  "tpsa": 40.54
+ },
+ {
+  "name": "fluoxetine",
+  "mw": 309.331,
+  "logp": 4.435,
+  "tpsa": 21.26
+ },
+ {
+  "name": "imipramine",
+  "mw": 280.415,
+  "logp": 3.875,
+  "tpsa": 6.48
+ },
+ {
+  "name": "carbamazepine",
+  "mw": 236.274,
+  "logp": 3.387,
+  "tpsa": 46.33
+ },
+ {
+  "name": "loperamide",
+  "mw": 477.048,
+  "logp": 5.088,
+  "tpsa": 43.78
+ },
+ {
+  "name": "atenolol",
+  "mw": 266.341,
+  "logp": 0.452,
+  "tpsa": 84.58
+ },
+ {
+  "name": "levodopa",
+  "mw": 197.19,
+  "logp": 0.052,
+  "tpsa": 103.78
+ },
+ {
+  "name": "phenytoin",
+  "mw": 252.273,
+  "logp": 1.77,
+  "tpsa": 58.2
+ },
+ {
+  "name": "dopamine",
+  "mw": 153.181,
+  "logp": 0.599,
+  "tpsa": 66.48
+ },
+ {
+  "name": "ibuprofen",
+  "mw": 206.285,
+  "logp": 3.073,
+  "tpsa": 37.3
+ },
+ {
+  "name": "a molecule given by its permeability",
+  "mw": 300,
+  "pm_cm_s": 2e-05
+ }
+]
