@@ -4,9 +4,9 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { course, horizonTable, provenance } from '../src/core.js';
 
-// Budgets. Each is the value measured on 10 December 2026 plus a margin; a feature that needs more raises the number here
-// in the same change, so growth is a decision and not an accident.
-//   source shipped to the page: 38,627 bytes, 14,116 gzipped (core 4,907, sha256 1,339, component 7,870)
+// Budgets. I measured each value on 10 December 2026 and added a margin. When a feature needs more, I raise the number here
+// in the same change, so growth is something I decide and not an accident.
+//   source shipped to the page: 42,788 bytes, 15,487 gzipped (core 13,371, sha256 2,706, component 26,711)
 //   one redraw of the component (course + six run lengths): 0.11 ms median in Node 24 on an Apple laptop
 //   a full pass over the 13 drugs (course, five run lengths, record): 1.6 ms
 const BUDGET = { rawBytes: 44000, gzipBytes: 16000, redrawMs: 5, passMs: 50 };

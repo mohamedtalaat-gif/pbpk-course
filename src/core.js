@@ -13,7 +13,7 @@
 
 import { sha256 } from './sha256.js';
 
-export const VERSION = '1.0.0'; // the same as package.json; a test keeps the two equal
+export const VERSION = '1.0.1'; // the same as package.json; a test keeps the two equal
 export const DEFAULTS = Object.freeze({
   vPlasma: 3.0, // L
   vBrain: 1.35, // L
@@ -250,7 +250,7 @@ function canonical(x) {
 
 /**
  * The record of one calculation: what went in, what the model was, and a SHA-256 of each as canonical JSON.
- * Deterministic on purpose (no date, no machine), so the same input gives the same record anywhere; the
+ * I left out the date and the machine on purpose, so the same input gives the same record anywhere; the
  * `modelSha256` changes when a constant, an expression or the way the summary is read off changes.
  * Throws the same RangeError as course() for input that cannot be computed.
  */

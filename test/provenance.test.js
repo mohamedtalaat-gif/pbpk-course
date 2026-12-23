@@ -9,8 +9,8 @@ const golden = JSON.parse(readFileSync(new URL('./golden.json', import.meta.url)
 const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 const node256 = (s) => createHash('sha256').update(s, 'utf8').digest('hex');
 
-// A pinned value: when the constants, the expressions or the way the summary is read off change, this fails on purpose,
-// and the new value is written here together with the change.
+// I pinned this value on purpose. When the constants, the expressions or the way the summary is read off change, this test
+// fails, and I write the new value here in the same change.
 const MODEL_SHA256 = '2c5d846527b9c52cfed337a26c9964a91172c005bd96f1b980184cbbcc4605c0';
 
 test('sha256 gives the FIPS 180-4 test vectors', () => {

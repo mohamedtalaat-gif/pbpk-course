@@ -4,7 +4,7 @@ import {
   DEFAULTS, RANGES, GUARD_FLOOR, course, provenance, trajectory, concentrationsAt, rates, validateCompounds, toMol, classify,
 } from '../src/core.js';
 
-// Seeded, so a failure repeats. The seeds are fixed in the file; to explore, change them and run again.
+// I fixed the seeds in this file so that a failure repeats. To explore, change them and run again.
 function rng(seed) {
   let a = seed >>> 0;
   return () => {

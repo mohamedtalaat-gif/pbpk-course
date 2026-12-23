@@ -5,7 +5,7 @@ A web component that draws the time course of a three-compartment brain model fo
 ```html
 <pbpk-course src="compounds.json"></pbpk-course>
 
-<script type="module" src="https://cdn.jsdelivr.net/gh/mohamedtalaat-gif/pbpk-course@1.0.0/src/pbpk-course.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/gh/mohamedtalaat-gif/pbpk-course@1.0.1/src/pbpk-course.js"></script>
 ```
 
 The demo in `demo/` draws thirteen drugs and one molecule given by its permeability. It must be served over HTTP, because modules and `fetch` do not work from `file://`:
@@ -87,7 +87,7 @@ el.getState();                                             // summary, parameter
 
 Once a slider or `set()` has changed the numbers of the picked molecule, the picker reads "custom values", `getState().edited` is true and `picked` still names the list entry it started from. Picking the molecule again or the reset button brings its own numbers back.
 
-`src/core.js` holds the calculation without any DOM, so it runs in Node (`npm install github:mohamedtalaat-gif/pbpk-course#1.0.0`):
+`src/core.js` holds the calculation without any DOM, so it runs in Node (`npm install github:mohamedtalaat-gif/pbpk-course#1.0.1`):
 
 ```js
 import { course, horizonTable, concentrationsAt } from 'pbpk-course/core';
@@ -110,7 +110,7 @@ horizonTable({ mw: 285, logp: 3.15, tpsa: 32.7 }, {}, [12, 24, 48]);  // Kp,uu f
 
 To see whether the tests would notice a mistake, I changed the code in twelve ways by hand (a coefficient, the point where the equal-rate case switches, the half-life normalisation, text accepted as a number, an invalid permeability falling back to logP, an entry dropped from a list, a constant in the SHA-256 table, the guard flag, the checks for non-finite values, a model constant) and ran the tests on each copy. Each was caught.
 
-The size and speed budgets are in `test/budget.test.js`: the code shipped to the page is about 39 KB (14 KB gzipped) and the test fails above 44 KB raw or 16 KB gzipped; one redraw of the calculation takes 0.1 ms in Node and the test allows 5 ms; the component itself, calculation and redraw of both charts, readout, table and record together, took 0.6 ms at the median (1.1 ms at the 95th percentile) over 200 changes of the sliders in a desktop browser on one Mac. Nothing here is loaded from another origin, and a test checks that no import, fetch or script in the code or the demo points to one. I did not measure the load on a slow connection; the size is the figure to judge that by.
+The size and speed budgets are in `test/budget.test.js`: the code shipped to the page is about 43 KB (15 KB gzipped) and the test fails above 44 KB raw or 16 KB gzipped; one redraw of the calculation takes 0.1 ms in Node and the test allows 5 ms; the component itself, calculation and redraw of both charts, readout, table and record together, took 0.6 ms at the median (1.1 ms at the 95th percentile) over 200 changes of the sliders in a desktop browser on one Mac. Nothing here is loaded from another origin, and a test checks that no import, fetch or script in the code or the demo points to one. I did not measure the load on a slow connection; the size is the figure to judge that by.
 
 ## Limits
 

@@ -1,6 +1,6 @@
 {
   "name": "pbpk-course",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A web component that draws the time course of a three-compartment brain model (plasma, brain, lysosome) for a small molecule, with the brain-to-plasma ratio over time and the window in which a single Kp,uu value is read off.",
   "type": "module",
   "main": "src/pbpk-course.js",
